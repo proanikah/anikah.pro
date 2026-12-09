@@ -1,2 +1,2 @@
 # anikah.pro
-My personal website, hosted on anikah.pro
+My personal website, hosted on Github :3
